@@ -1,14 +1,14 @@
-import Footer from "./Footer"
-import Navbar from "./Navbar"
+import Footer from './Footer'
+import Navbar from './Navbar'
 
 const Layout = ({ children }) => {
   return (
-    <div className="content">
+    <div className="site">
       <Navbar />
-      { children }
+      <main className="site-main">{children}</main>
       <Footer />
     </div>
-  );
+  )
 }
- 
-export default Layout;
+
+export default Layout

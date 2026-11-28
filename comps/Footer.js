@@ -1,11 +1,9 @@
-import React from 'react'
-
 const Footer = () => {
-    return (
-        <footer>
-            Copyright { new Date().getFullYear()} Sizwe Mnothoza
-        </footer>
-    )
+  return (
+    <footer className="site-footer">
+      Copyright {new Date().getFullYear()} Sizwe Mnothoza
+    </footer>
+  )
 }
 
 export default Footer
