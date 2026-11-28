@@ -20,7 +20,8 @@ const index = () => {
       <div className={styles.gridItem}>
         <Image className={styles.projectImage} src='/ethute logo.jpg' width={200} height={250} alt='project 2' />
         <p>
-          eThute is an online learning and tutoring platform. We connect learnera with tutors and provide quality content
+          eThute is an online learning and tutoring platform. We connect
+          learners with tutors and provide quality content.
         </p>
         <a href='https://github.com/sizwemorrismnothoza/e-Thute' className={styles.btn}>Git Hub</a>
       </div>

@@ -6,15 +6,23 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Sizwe Mnothoza</title>
+        <title>Sizwe Mnothoza | Full Stack Developer</title>
+        <meta
+          name="description"
+          content="Full Stack Developer in Centurion, Gauteng — React, Angular, Node, and Java."
+        />
       </Head>
       <div>
-        <p className={styles.title}>Welcome to my website</p>
-        <p className={styles.text}>I am excited to showcase my skills and projects</p>
+        <p className={styles.title}>Sizwe Mnothoza</p>
+        <p className={styles.text}>
+          React | Angular | Node | Java Full Stack Developer based in Centurion,
+          Gauteng. I build clean, scalable, user-centered applications across
+          the stack.
+        </p>
         <Link href="/projects/">
           <a className={styles.btn}>View Projects</a>
         </Link>
       </div>
     </>
-  );
+  )
 }
