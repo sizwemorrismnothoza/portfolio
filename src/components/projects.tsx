@@ -1,7 +1,8 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
-import { projects } from "@/lib/content";
 import { Reveal } from "@/components/reveal";
+import { assetPath } from "@/lib/assets";
+import { projects } from "@/lib/content";
 
 export function Projects() {
   return (
@@ -27,7 +28,7 @@ export function Projects() {
                 <div className="relative aspect-[16/10] overflow-hidden bg-panel">
                   {project.image != null ? (
                     <Image
-                      src={project.image}
+                      src={assetPath(project.image)}
                       alt={project.imageAlt}
                       fill
                       sizes="(max-width: 768px) 100vw, 40vw"

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { buttonVariants } from "@/components/ui/button";
+import { assetPath } from "@/lib/assets";
 import { profile } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
@@ -57,7 +58,7 @@ export function Hero() {
 
         <div className="hero-media relative min-h-[52vh] w-full lg:min-h-full">
           <Image
-            src="/sizwe-profile.jpg"
+            src={assetPath("/sizwe-profile.jpg")}
             alt={`${profile.name}, full stack developer`}
             fill
             priority
