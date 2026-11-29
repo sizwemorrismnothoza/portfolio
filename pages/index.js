@@ -124,9 +124,9 @@ export default function Home() {
               className="hero-photo"
               src="/sizwe-profile-pic.jpg"
               alt=""
-              layout="fill"
-              objectFit="cover"
-              objectPosition="center top"
+              fill
+              sizes="(max-width: 900px) 100vw, 50vw"
+              style={{ objectFit: 'cover', objectPosition: 'center top' }}
               priority
             />
           </div>

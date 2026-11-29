@@ -57,10 +57,8 @@ const Navbar = () => {
 
   return (
     <header className={`nav${scrolled ? ' is-scrolled' : ''}`}>
-      <Link href="/#top">
-        <a className="nav-brand" onClick={goHomeSection('#top')}>
-          Sizwe Mnothoza
-        </a>
+      <Link href="/#top" className="nav-brand" onClick={goHomeSection('#top')}>
+        Sizwe Mnothoza
       </Link>
 
       <button
@@ -76,13 +74,12 @@ const Navbar = () => {
       <ul className={`nav-links${open ? ' is-open' : ''}`}>
         {LINKS.map((link) => (
           <li key={link.id}>
-            <Link href={`/${link.href}`}>
-              <a
-                className={active === link.id ? 'is-active' : undefined}
-                onClick={goHomeSection(link.href)}
-              >
-                {link.label}
-              </a>
+            <Link
+              href={`/${link.href}`}
+              className={active === link.id ? 'is-active' : undefined}
+              onClick={goHomeSection(link.href)}
+            >
+              {link.label}
             </Link>
           </li>
         ))}

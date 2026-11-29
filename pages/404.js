@@ -21,11 +21,7 @@ const NotFound = () => {
       <div className="not-found">
         <h1>Page not found</h1>
         <p>
-          Heading home — or{' '}
-          <Link href="/">
-            <a>go there now</a>
-          </Link>
-          .
+          Heading home — or <Link href="/">go there now</Link>.
         </p>
       </div>
     </>
