@@ -1,24 +1,21 @@
 # Sizwe Mnothoza — Portfolio
 
-Personal portfolio site for **Sizwe Mnothoza**, Full Stack Developer (React | Angular | Node | Java).
+Personal portfolio site deployed on Vercel.
 
-Live: [portfolio-nu-one-18.vercel.app](https://portfolio-nu-one-18.vercel.app/)
+**Live:** https://portfolio-nu-one-18.vercel.app
 
 ## Stack
 
-- Next.js 12 (Pages Router)
-- React 18
-- Custom CSS (no Bootstrap)
+- Node.js 22
+- Next.js 16 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- shadcn/ui
 
-## Run locally
+## Local development
 
 ```bash
 npm install
-npm run dev
+npm run dev -- --port 3847
 ```
-
-Open [http://localhost:3000](http://localhost:3000).
-
-## Deploy
-
-Connected to Vercel from the `master` branch on GitHub. Merge updates into `master` to publish.
